@@ -1,0 +1,137 @@
+[gd_scene load_steps=10 format=3 uid="uid://12q5swdgn5nj"]
+
+[ext_resource type="Texture2D" uid="uid://drnjlx6qcysg7" path="res://Materials/696.jpg" id="1_a02cp"]
+[ext_resource type="PackedScene" uid="uid://bh7afdjh30boe" path="res://Scenes/player.tscn" id="2_go701"]
+[ext_resource type="PackedScene" uid="uid://b8ahsrkhhc5u3" path="res://Scenes/crypt.tscn" id="3_5a7ea"]
+[ext_resource type="PackedScene" uid="uid://b85gajmeqmoju" path="res://Scenes/road.tscn" id="4_8j60k"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_go701"]
+sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
+ground_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
+
+[sub_resource type="Sky" id="Sky_5a7ea"]
+sky_material = SubResource("ProceduralSkyMaterial_go701")
+
+[sub_resource type="Environment" id="Environment_8j60k"]
+background_mode = 2
+sky = SubResource("Sky_5a7ea")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_go701"]
+albedo_texture = ExtResource("1_a02cp")
+uv1_triplanar = true
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_go701"]
+
+[node name="World" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_8j60k")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.866025, -0.433013, 0.25, 0, 0.5, 0.866025, -0.5, 0.75, -0.433013, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Map" type="Node3D" parent="."]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Map"]
+size = Vector3(100, 0.04, 100)
+material = SubResource("StandardMaterial3D_go701")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Map/CSGBox3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Map/CSGBox3D/StaticBody3D"]
+shape = SubResource("WorldBoundaryShape3D_go701")
+
+[node name="Player" parent="." instance=ExtResource("2_go701")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 2.41901, 0, -17.2844)
+
+[node name="crypt" parent="." instance=ExtResource("3_5a7ea")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 2.30986, 0, -9.22219)
+
+[node name="Road" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.84173, 0, -22.984)
+
+[node name="road" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.527786, 0, 8.4989)
+
+[node name="road2" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0592659, 0, 7.11971)
+
+[node name="road3" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0250406, 0, 5.6788)
+
+[node name="road4" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.569964, 0, 4.30472)
+
+[node name="road5" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.113341, 2.38419e-07, 3.05484)
+
+[node name="road6" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.446524, 0, 1.52553)
+
+[node name="road7" parent="Road" instance=ExtResource("4_8j60k")]
+
+[node name="road8" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.68025, 0, 2.988)
+
+[node name="road9" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.60749, 0, 2.988)
+
+[node name="road10" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.21382, 0, 2.988)
+
+[node name="road11" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1825, 0, 2.988)
+
+[node name="road12" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.42328, 0, 3.02968)
+
+[node name="road13" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.84412, 0, 3.1305)
+
+[node name="road14" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.5099, -2.38419e-07, 3.1869)
+
+[node name="road15" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.171, 0, 3.2123)
+
+[node name="road16" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.2216, 0, 4.9777)
+
+[node name="road17" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.2933, 0, 6.9234)
+
+[node name="road18" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.231, 0, 9.1872)
+
+[node name="road19" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.2127, 0, 11.2914)
+
+[node name="road20" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.2342, 0, 13.5295)
+
+[node name="road21" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.3954, 0, 15.8959)
+
+[node name="road22" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.3684, 0, 18.2231)
+
+[node name="road23" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.3806, 0, 20.2943)
+
+[node name="road24" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.2997, 0, 22.2954)
+
+[node name="road25" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.2854, 4.76837e-07, 24.2859)
+
+[node name="road26" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.1862, 0, 26.1517)
+
+[node name="road27" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.4604, 0, 26.1746)
+
+[node name="road28" parent="Road" instance=ExtResource("4_8j60k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.66312, 0, 26.0165)

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://iueiamnwuv76"
+path="res://.godot/imported/crypt-small-entrance-alternative.obj-a46ca258b44e4f8eb98cba9f287ffc93.mesh"
+
+[deps]
+
+files=["res://.godot/imported/crypt-small-entrance-alternative.obj-a46ca258b44e4f8eb98cba9f287ffc93.mesh"]
+
+source_file="res://Materials/kenney_graveyard-kit/Models/OBJ format/crypt-small-entrance-alternative.obj"
+dest_files=["res://.godot/imported/crypt-small-entrance-alternative.obj-a46ca258b44e4f8eb98cba9f287ffc93.mesh", "res://.godot/imported/crypt-small-entrance-alternative.obj-a46ca258b44e4f8eb98cba9f287ffc93.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

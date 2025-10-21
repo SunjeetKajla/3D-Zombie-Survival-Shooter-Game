@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://b85gajmeqmoju"]
+
+[ext_resource type="PackedScene" uid="uid://drarom7pf80nf" path="res://Models/Road/road.glb" id="1_s5bdx"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b51y2"]
+albedo_color = Color(0.309804, 0.286275, 0.282353, 1)
+
+[node name="road" instance=ExtResource("1_s5bdx")]
+
+[node name="road" parent="." index="0"]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 0, 0)
+surface_material_override/0 = SubResource("StandardMaterial3D_b51y2")

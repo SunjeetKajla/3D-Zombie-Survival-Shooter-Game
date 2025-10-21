@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d2xwd7r3wdl1n"
+path="res://.godot/imported/crypt.obj-34b276ee7b76d760ad93b58021fbac48.mesh"
+
+[deps]
+
+files=["res://.godot/imported/crypt.obj-34b276ee7b76d760ad93b58021fbac48.mesh"]
+
+source_file="res://Materials/kenney_graveyard-kit/Models/OBJ format/crypt.obj"
+dest_files=["res://.godot/imported/crypt.obj-34b276ee7b76d760ad93b58021fbac48.mesh", "res://.godot/imported/crypt.obj-34b276ee7b76d760ad93b58021fbac48.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://hy6lsea5obeh"
+path="res://.godot/imported/shovel.obj-44f68a6798e6e6dd1408e4f340bd59df.mesh"
+
+[deps]
+
+files=["res://.godot/imported/shovel.obj-44f68a6798e6e6dd1408e4f340bd59df.mesh"]
+
+source_file="res://Materials/kenney_graveyard-kit/Models/OBJ format/shovel.obj"
+dest_files=["res://.godot/imported/shovel.obj-44f68a6798e6e6dd1408e4f340bd59df.mesh", "res://.godot/imported/shovel.obj-44f68a6798e6e6dd1408e4f340bd59df.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
